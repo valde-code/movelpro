@@ -1,0 +1,22 @@
+# Bloquear pastas pesadas de dependências e builds (caso não estejam no .gitignore)
+**/node_modules/**
+**/dist/**
+**/build/**
+**/.cache/**
+**/design-refs/**
+
+# Bloquear logs e arquivos temporários que mudam toda hora
+*.log
+temp/
+tmp/
+
+# Segurança: Bloquear arquivos de ambiente e chaves para evitar vazamento de tokens
+.env*
+*.pem
+*.key
+*.crt
+
+# Evitar que a IA vasculhe históricos ou documentações locais gigantescas
+.git/
+docs/site/
+docs/archive/

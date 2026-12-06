@@ -1,0 +1,43 @@
+# Dependências
+**/node_modules/
+
+# Builds, caches e relatórios
+**/dist/
+**/build/
+**/.cache/
+**/.vite/
+**/coverage/
+**/*.tsbuildinfo
+
+# Artefatos de documentação gerados
+/docs/generated/
+
+# Bancos e dados locais
+/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+scripts/migrate-sqlite-to-supabase/migration_map.json
+
+# Configuração local e segredos (mantém os arquivos de exemplo)
+**/.env*
+!**/.env.example
+*.pem
+*.key
+*.crt
+
+# Logs e temporários
+*.log
+**/logs/
+/temp/
+/tmp/
+*.tmp
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
